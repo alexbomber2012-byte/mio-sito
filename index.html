@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cinema Universe</title>
+<style>
+body{
+    background:#000;
+    color:white;
+    font-family:Arial,sans-serif;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.movies{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.movie{
+    width:220px;
+    background:#111;
+    padding:10px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(255,255,255,0.1);
+}
+
+.movie img{
+    width:100%;
+    height:330px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.movie h3{
+    color:white;
+}
+
+.movie button{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+    width:100%;
+    font-size:16px;
+}
+</style>
+</head>
+<body>
+
+<h1>🎬 Cinema Universe</h1>
+
+<div class="movies">
+
+  <div class="movie">
+    <img src="https://image.tmdb.org/t/p/original/9JCQtDCSpPR2ld55yNlEg1VwcQo.jpg">
+    <h3>Spider-Man</h3>
+    <button onclick="openTrailer('https://www.youtube.com/watch?v=JfVOs4VSpmA')">
+      Guarda Trailer
+    </button>
+  </div>
+
+  <div class="movie">
+    <img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2025/12/ODY_Helmet1Sheet12_RGB_1.jpg">
+    <h3>The Odyssey</h3>
+    <button onclick="openTrailer('https://www.youtube.com/results?search_query=the+odyssey+trailer')">
+      Guarda Trailer
+    </button>
+  </div>
+
+  <div class="movie">
+    <img src="https://media.fstatic.com/lsvZSmba5WqUWxgvVQLoDSPXcoc=/322x478/smart/filters:format(webp)/media/movies/covers/2025/03/imagem_2025-03-15_110748937.png">
+    <h3>Backrooms</h3>
+    <button onclick="openTrailer('https://www.youtube.com/results?search_query=backrooms+movie+trailer')">
+      Guarda Trailer
+    </button>
+  </div>
+
+  <div class="movie">
+    <img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2025/12/avengers-doomsday-poster.jpg">
+    <h3>Avengers Doomsday</h3>
+    <button onclick="openTrailer('https://www.youtube.com/results?search_query=avengers+doomsday+trailer')">
+      Guarda Trailer
+    </button>
+  </div>
+
+  <div class="movie">
+    <img src="https://media.gq.com.mx/photos/6a11e3ff67605693c1854a4e/master/w_1600%2Cc_limit/The-mandaloria-and-grogu-poster.jpg">
+    <h3>The Mandalorian</h3>
+    <button onclick="openTrailer('https://www.youtube.com/results?search_query=mandalorian+grogu+trailer')">
+      Guarda Trailer
+    </button>
+  </div>
+
+</div>
+
+<script>
+function openTrailer(url) {
+  window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
